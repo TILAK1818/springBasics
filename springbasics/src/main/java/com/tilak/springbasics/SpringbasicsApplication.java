@@ -17,6 +17,7 @@ public class SpringbasicsApplication {
 		ApplicationContext context=SpringApplication.run(SpringbasicsApplication.class, args);
 		Dev1 obj=context.getBean(Dev1.class);
 		obj.greet1();
+
 		
 		// still you'll get no such bean exception
 		//spring won't create objects for alll the classes we use
